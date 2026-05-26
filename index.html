@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Random Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="animated-bg"></div>
+
+    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <div class="quote-container">
+        <div class="quote-mark text-top">“</div>
+        <div class="quote-text">
+            <p id="quote">Click the button below to generate a beautiful quote.</p>
+        </div>
+        <div class="quote-author">
+            <span id="author">— Creator</span>
+        </div>
+        <div class="quote-mark text-bottom">”</div>
+
+        <hr class="separator">
+
+        <div class="buttons-container">
+            <div class="action-buttons">
+                <button id="copy-btn" class="action-btn" title="Copy Quote">
+                    <i class="far fa-copy"></i>
+                </button>
+                <button id="share-btn" class="action-btn" title="Share on X (Twitter)">
+                    <i class="fab fa-x-twitter"></i>
+                </button>
+            </div>
+            <button id="new-quote-btn" class="main-btn">New Quote</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
